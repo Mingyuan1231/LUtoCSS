@@ -1,0 +1,28 @@
+{
+  "python_version": "3.12.14",
+  "tests_run": 22,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "all_checks_passed": true,
+  "elapsed_seconds": 32.866,
+  "source_sha256": {
+    "lu_css/__init__.py": "518f7b72c56842407b569d65d7fcf0ff945883cec9e617ff3570cbef152121ca",
+    "lu_css/__main__.py": "01cb4a72a037423acf6cfff5b01b69e5b586a0ac73530733908d2f626513bdf3",
+    "lu_css/_binary.py": "1d7334a314596a7fcd2d4d420db07a37be942d054a1e759cac1e67f5b0946766",
+    "lu_css/_graph.py": "a94e46d3e03a3740c37913b6b57be252e169e6e8a32027b5eef8fc018207f4de",
+    "lu_css/_modular.py": "337b4eff47e52e5ea2f9c4c3063e0642cb2ad1e1444bd2647f3b95f4467a895d",
+    "lu_css/_solver.py": "ac9b83741b5aa75707fadb703ae713c07425324fe8d0760b3900ed73be53e06b",
+    "lu_css/gates.py": "b7e62dfa5c7bc22fc7418158acc472e44dc28059ba05f8b0d40f97a55d120f40",
+    "lu_css/pauli.py": "87995e3c3166be3797d870528a0861647d572ba6e1a807988bc0f25530a6f02d",
+    "examples/seed_codes.py": "23ccccd0962da0f094eeab4d4a9f5b930a8a20fddd6fa0df9eb195a8b348f0f7",
+    "tests/__init__.py": "80b510b4749ea52b88cddfd485e6137d3f5243605c0d327f3cbb08c3c725ccad",
+    "tests/exact_oracles.py": "5e7408fa17c9470404eea97d7b41ec10a5f51ba239139bc6b9bbe64be75a7a3b",
+    "tests/helpers.py": "0870e1f6d6dda3718501a107a257b86068f1762ff54e7ec31fb0b22942784555",
+    "tests/test_algebra.py": "960f35f801687aad17018c24db08763629dcb26a1f3e8a9bf2c2461b2759017c",
+    "tests/test_public.py": "1a0b4387c174d9238689f17826d1cf25ee4d960e9f9c4987f09861bd227bf5b7",
+    "tests/test_seeds.py": "288b522e473963c9a8d8baf02848d0308d8ad9566724c3178ffa9471b54beb7b",
+    "tests/test_witnesses.py": "049ae128ea8a1a78d2717d9b1ef504a3f372a08e8d9600b94f1ee7631deea4fb",
+    "tools/validate.py": "4df12d273f2dca126bfdffcb148a4ca281bbfdcdeb749e151439f1ec5ba50247"
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "n": 27,
+    "k": 1,
+    "logical_basis_states": 2,
+    "amplitudes_checked": 128,
+    "phase_exponents_mod_8_by_b": [
+      [
+        0
+      ],
+      [
+        7
+      ]
+    ]
+  },
+  {
+    "n": 30,
+    "k": 2,
+    "logical_basis_states": 4,
+    "amplitudes_checked": 256,
+    "phase_exponents_mod_8_by_b": [
+      [
+        0
+      ],
+      [
+        7
+      ]
+    ]
+  },
+  {
+    "n": 34,
+    "k": 5,
+    "logical_basis_states": 32,
+    "amplitudes_checked": 2048,
+    "phase_exponents_mod_8_by_b": [
+      [
+        0
+      ],
+      [
+        7
+      ]
+    ]
+  }
+]

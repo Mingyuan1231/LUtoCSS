@@ -75,6 +75,10 @@ These examples have parameters `[[27,1,3]]`, `[[30,2,3]]`, and `[[34,5,3]]`.
 They are LU-to-CSS but not LC-to-CSS. `python -m examples.seed_codes 27`
 emits the source as JSON; add `--target` for its CSS target.
 
+Run `python -m examples.verify_transversal` to verify the logical gate on
+every basis state of the three encodings. The [recorded phases](examples/transversal_results.json)
+give exponents 0 and 7 modulo 8 for logical bit values 0 and 1, respectively.
+
 | Validation | Scope | Expected result |
 | --- | --- | --- |
 | CSS graph decisions | All 1,099 labelled graphs through five vertices | Agreement with the enumerated LC classification; valid witnesses |

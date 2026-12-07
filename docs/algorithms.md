@@ -1,7 +1,6 @@
 # Algorithms
 
-The implementation follows *Local-unitary equivalence and CSS conversion
-of stabilizer states and codes in polynomial time*, Mingyuan Wang (2026).
+The implementation follows *Local-unitary equivalence and CSS representatives of stabilizer codes*, Mingyuan Wang (2026).
 
 | Module | Role |
 | --- | --- |
@@ -92,6 +91,8 @@ the bounds are `O(m n^2) + O(n^4 log^3(n+1))` for conversion and
 and `m2` count supplied generators, including redundancies. Each output
 local gate has a constant number of Clifford and dyadic-rotation factors.
 
-The construction and proofs are in manuscript Sections III–VI and
-Appendices A, B, and D. [Validation](validation.md) supplies finite checks
-of the implementation.
+Section III gives the reduction from codes to states. Section IV and
+Appendices D and E describe the fixed cover and the LU-equivalence test.
+Section V and Appendix F give the LU-to-CSS algorithm. Appendices A and B
+cover signed tableaux, legal multiplicities, and componentwise anchors.
+[Validation](validation.md) describes the finite checks of the implementation.

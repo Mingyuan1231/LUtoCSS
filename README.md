@@ -1,7 +1,6 @@
 # Local-unitary equivalence and CSS conversion
 
-Code for **Local-unitary equivalence and CSS conversion of stabilizer states
-and codes in polynomial time**. Developed by Mingyuan Wang.
+Code for **Local-unitary equivalence and CSS representatives of stabilizer codes**. Developed by Mingyuan Wang.
 
 The package implements two constructive algorithms on fixed labelled qubits:
 
@@ -108,6 +107,5 @@ processing adds `O(m n^2)`. See [algorithm details](docs/algorithms.md).
 ## License and citation
 
 [MIT License](LICENSE), copyright 2026 Mingyuan Wang.
-Please cite *Local-unitary equivalence and CSS conversion of stabilizer states
-and codes in polynomial time*, Mingyuan Wang (2026, working manuscript). Machine-readable
+Please cite *Local-unitary equivalence and CSS representatives of stabilizer codes*, Mingyuan Wang (2026, working manuscript). Machine-readable
 citation metadata is in [CITATION.cff](CITATION.cff).

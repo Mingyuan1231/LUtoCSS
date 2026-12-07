@@ -87,7 +87,7 @@ def partner(graph, full):
 
 
 def fast_cover(graph):
-    """Section V.A: retain the full-cut-rank working set across extractions."""
+    """Retain the full-cut-rank working set across extractions (Appendix E.B)."""
     full = covered = 0
     cover = []
     for a in range(len(graph)):

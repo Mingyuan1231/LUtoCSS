@@ -9,7 +9,7 @@ authors:
     given-names: Mingyuan
 preferred-citation:
   type: unpublished
-  title: "Local-unitary equivalence and CSS conversion of stabilizer states and codes in polynomial time"
+  title: "Local-unitary equivalence and CSS representatives of stabilizer codes"
   authors:
     - family-names: Wang
       given-names: Mingyuan

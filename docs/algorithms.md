@@ -1,6 +1,6 @@
 # Algorithms
 
-The implementation follows *Local-unitary equivalence and CSS representatives of stabilizer codes*, Mingyuan Wang (2026).
+The implementation follows Mingyuan Wang's *Local-unitary equivalence and CSS representatives of stabilizer codes* ([arXiv:2612.11944](https://arxiv.org/abs/2612.11944)).
 
 | Module | Role |
 | --- | --- |

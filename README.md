@@ -1,6 +1,6 @@
 # Local-unitary equivalence and CSS conversion
 
-Code for **Local-unitary equivalence and CSS representatives of stabilizer codes**. Developed by Mingyuan Wang.
+Code for Mingyuan Wang's *Local-unitary equivalence and CSS representatives of stabilizer codes* ([arXiv:2612.11944](https://arxiv.org/abs/2612.11944)).
 
 The package implements two constructive algorithms on fixed labelled qubits:
 
@@ -107,5 +107,9 @@ processing adds `O(m n^2)`. See [algorithm details](docs/algorithms.md).
 ## License and citation
 
 [MIT License](LICENSE), copyright 2026 Mingyuan Wang.
-Please cite *Local-unitary equivalence and CSS representatives of stabilizer codes*, Mingyuan Wang (2026, working manuscript). Machine-readable
-citation metadata is in [CITATION.cff](CITATION.cff).
+Please cite the paper when using this implementation.
+
+Mingyuan Wang. *Local-unitary equivalence and CSS representatives of stabilizer codes*.
+[arXiv:2612.11944](https://arxiv.org/abs/2612.11944) (2026).
+
+Machine-readable citation metadata is in [CITATION.cff](CITATION.cff).

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the accompanying manuscript when using this implementation."
+message: "Please cite the accompanying paper when using this implementation."
 title: "LU equivalence and CSS conversion of stabilizer codes"
 type: software
 version: 0.1.0
@@ -8,10 +8,12 @@ authors:
   - family-names: Wang
     given-names: Mingyuan
 preferred-citation:
-  type: unpublished
+  type: article
   title: "Local-unitary equivalence and CSS representatives of stabilizer codes"
   authors:
     - family-names: Wang
       given-names: Mingyuan
   year: 2026
-  notes: "Working manuscript."
+  journal: arXiv
+  doi: "10.48550/arXiv.2612.11944"
+  url: "https://arxiv.org/abs/2612.11944"

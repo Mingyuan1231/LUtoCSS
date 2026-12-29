@@ -30,8 +30,8 @@ Theorem II.1 shows what happens once we reach CSS form. All CSS codes in
 the same LU orbit belong to a single LC class.
 
 The [distance-three examples](#distance-three-examples) below let you run
-both algorithms on this code and verify the logical gate for the reverse
-switch.
+both algorithms on this code and verify the
+[logical gate for the reverse switch](https://mingyuanwang.org/publications/lu-to-css/#example).
 
 ## Quick start
 
